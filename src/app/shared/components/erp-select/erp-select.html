@@ -1,0 +1,43 @@
+<app-erp-form-field
+
+    [label]="label"
+
+    [required]="required"
+
+    [hint]="hint"
+
+    [error]="error">
+
+    <select
+
+        class="form-select"
+
+        [disabled]="disabled"
+
+        [ngModel]="value"
+
+        (ngModelChange)="updateValue($event)"
+
+        (blur)="blur()">
+
+        <option
+            [ngValue]="null">
+
+            {{placeholder}}
+
+        </option>
+
+        @for(option of options; track option){
+
+            <option
+                [ngValue]="option[optionValue]">
+
+                {{option[optionLabel]}}
+
+            </option>
+
+        }
+
+    </select>
+
+</app-erp-form-field>

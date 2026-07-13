@@ -1,0 +1,44 @@
+@use '../../../../styles/variables' as *;
+
+.loader-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(255,255,255,.75);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1000;
+
+    backdrop-filter:blur(2px);
+}
+
+.loader-card{
+
+    background:white;
+
+    border-radius:$radius;
+
+    padding:30px;
+
+    box-shadow:$shadow;
+
+    text-align:center;
+
+    min-width:180px;
+}
+
+.loader-card p{
+
+    margin-top:15px;
+
+    margin-bottom:0;
+
+    color:#666;
+}

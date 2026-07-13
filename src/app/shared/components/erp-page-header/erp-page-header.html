@@ -1,0 +1,35 @@
+<div class="page-header">
+
+    <div class="page-info">
+
+        @if(icon){
+
+            <div class="icon">
+
+                <i [class]="icon"></i>
+
+            </div>
+
+        }
+
+        <div>
+
+            <h2>{{title}}</h2>
+
+            @if(subtitle){
+
+                <p>{{subtitle}}</p>
+
+            }
+
+        </div>
+
+    </div>
+
+    <div class="page-actions">
+
+        <ng-content></ng-content>
+
+    </div>
+
+</div>

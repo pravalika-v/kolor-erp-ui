@@ -1,0 +1,41 @@
+<app-erp-dialog
+
+    [visible]="visible"
+
+    [title]="title"
+
+    (close)="cancel.emit()">
+
+    <div class="confirm-content">
+
+        <i class="fa-solid fa-circle-question"></i>
+
+        <p>{{message}}</p>
+
+    </div>
+
+    <div class="buttons">
+
+        <app-erp-button
+
+            [label]="cancelLabel"
+
+            variant="outline"
+
+            (clicked)="cancel.emit()">
+
+        </app-erp-button>
+
+        <app-erp-button
+
+            [label]="confirmLabel"
+
+            variant="danger"
+
+            (clicked)="confirm.emit()">
+
+        </app-erp-button>
+
+    </div>
+
+</app-erp-dialog>

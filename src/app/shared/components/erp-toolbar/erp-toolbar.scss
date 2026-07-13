@@ -1,0 +1,39 @@
+@use '../../../../styles/variables' as *;
+
+.erp-toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:20px;
+
+    flex-wrap:wrap;
+}
+
+.toolbar-left,
+.toolbar-center,
+.toolbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+}
+
+.toolbar-center{
+
+    flex:1;
+
+    justify-content:center;
+}
+
+.toolbar-right{
+
+    margin-left:auto;
+}

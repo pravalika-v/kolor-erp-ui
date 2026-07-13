@@ -1,0 +1,37 @@
+<button
+
+    [type]="type"
+
+    (click)="onClick()"
+
+    [disabled]="loading || disabled"
+
+    class="erp-btn"
+
+    [ngClass]="[
+        variant,
+        size,
+        fullWidth ? 'full-width' : ''
+    ]">
+
+    @if(loading){
+
+        <span class="spinner-border spinner-border-sm me-2"></span>
+
+    }
+
+    @if(icon && iconPosition==='left' && !loading){
+
+        <i [class]="icon"></i>
+
+    }
+
+    <span>{{label}}</span>
+
+    @if(icon && iconPosition==='right' && !loading){
+
+        <i [class]="icon"></i>
+
+    }
+
+</button>

@@ -1,0 +1,41 @@
+@if(visible){
+
+<div class="dialog-overlay"
+
+     (click)="backdropClick()">
+
+    <div
+
+        class="dialog"
+
+        [style.max-width]="width"
+
+        (click)="$event.stopPropagation()">
+
+        <div class="dialog-header">
+
+            <h5>{{title}}</h5>
+
+            <button
+
+                class="close-btn"
+
+                (click)="closeDialog()">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="dialog-body">
+
+            <ng-content></ng-content>
+
+        </div>
+
+    </div>
+
+</div>
+
+}

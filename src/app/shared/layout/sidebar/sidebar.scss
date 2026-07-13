@@ -1,0 +1,151 @@
+@use '../../../../styles/variables' as *;
+
+.sidebar{
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    width:$sidebar-width;
+
+    height:100vh;
+
+    background:white;
+
+    border-right:1px solid $border;
+
+    display:flex;
+
+    flex-direction:column;
+
+    overflow-y:auto;
+
+    transition:$transition;
+
+    z-index:1000;
+
+}
+
+.brand{
+
+    padding:30px 24px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    border-bottom:1px solid $border;
+
+}
+
+.brand-logo{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:12px;
+
+    background:$primary;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:700;
+
+    font-size:18px;
+
+}
+
+.brand h4{
+
+    margin:0;
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+
+.brand span{
+
+    color:$text-light;
+
+    font-size:13px;
+
+}
+
+nav{
+
+    padding:20px 16px;
+
+}
+
+.menu-title{
+
+    font-size:11px;
+
+    font-weight:700;
+
+    color:$text-light;
+
+    margin:18px 12px 10px;
+
+    letter-spacing:1px;
+
+}
+
+nav a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:13px 14px;
+
+    border-radius:10px;
+
+    color:$text;
+
+    text-decoration:none;
+
+    transition:.25s;
+
+    margin-bottom:4px;
+
+}
+
+nav a i{
+
+    width:22px;
+
+    text-align:center;
+
+}
+
+nav a:hover{
+
+    background:$primary-light;
+
+    color:$primary;
+
+}
+
+nav a.active{
+
+    background:$primary;
+
+    color:white;
+
+}

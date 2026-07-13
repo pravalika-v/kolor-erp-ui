@@ -1,0 +1,33 @@
+<app-erp-form-field
+
+    [label]="label"
+
+    [required]="required"
+
+    [hint]="hint"
+
+    [error]="showError ? errorMessage : ''">
+
+    <textarea
+
+        class="form-control"
+
+        [rows]="rows"
+
+        [placeholder]="placeholder"
+
+        [readonly]="readonly"
+
+        [disabled]="disabled"
+
+        [maxlength]="maxlength"
+
+        [ngModel]="value"
+
+        (ngModelChange)="updateValue($event)"
+
+        (blur)="blur()">
+
+    </textarea>
+
+</app-erp-form-field>

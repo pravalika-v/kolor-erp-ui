@@ -1,0 +1,51 @@
+<div class="erp-card">
+
+    @if(title || subtitle){
+
+        <div class="card-header">
+
+            <div class="title-section">
+
+                @if(icon){
+
+                    <i [class]="icon"></i>
+
+                }
+
+                <div>
+
+                    @if(title){
+
+                        <h5>{{title}}</h5>
+
+                    }
+
+                    @if(subtitle){
+
+                        <small>{{subtitle}}</small>
+
+                    }
+
+                </div>
+
+            </div>
+
+            <div class="header-actions">
+
+                <ng-content select="[card-actions]"></ng-content>
+
+            </div>
+
+        </div>
+
+    }
+
+    <div
+        class="card-body"
+        [class.no-padding]="noPadding">
+
+        <ng-content></ng-content>
+
+    </div>
+
+</div>

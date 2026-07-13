@@ -1,0 +1,29 @@
+<app-erp-form-field
+
+    [label]="label"
+
+    [required]="required"
+
+    [hint]="hint"
+
+    [error]="error">
+
+    <input
+
+        class="form-control"
+
+        type="date"
+
+        [min]="min"
+
+        [max]="max"
+
+        [disabled]="disabled"
+
+        [ngModel]="value"
+
+        (ngModelChange)="updateValue($event)"
+
+        (blur)="blur()">
+
+</app-erp-form-field>

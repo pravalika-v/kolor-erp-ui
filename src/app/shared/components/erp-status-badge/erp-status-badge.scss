@@ -1,0 +1,51 @@
+@use '../../../../styles/variables' as *;
+
+.status-badge{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:25px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+}
+
+.success{
+
+    background:#D4EDDA;
+
+    color:#155724;
+}
+
+.danger{
+
+    background:#F8D7DA;
+
+    color:#721C24;
+}
+
+.warning{
+
+    background:#FFF3CD;
+
+    color:#856404;
+}
+
+.secondary{
+
+    background:#ECECEC;
+
+    color:#555;
+}
+
+.primary{
+
+    background:$secondary;
+
+    color:$primary;
+}

@@ -1,0 +1,48 @@
+<app-erp-page-header
+    title="Products"
+    subtitle="Manage product catalog">
+
+    <button
+        class="btn btn-primary"
+        (click)="addProduct()">
+
+        <i class="fa fa-plus me-2"></i>
+
+        Add Product
+
+    </button>
+
+</app-erp-page-header>
+
+<app-erp-search
+    placeholder="Search products..."
+    (search)="search($event)">
+</app-erp-search>
+
+<app-erp-table
+    [columns]="columns"
+    [data]="products"
+    [loading]="loading"
+    (edit)="edit($event)"
+    (delete)="delete($event)">
+</app-erp-table>
+
+<app-erp-pagination
+    [page]="page"
+    [totalPages]="totalPages">
+</app-erp-pagination>
+
+<app-erp-dialog
+    [visible]="showDialog"
+    [title]="selectedProduct ? 'Edit Product' : 'Add Product'"
+    width="900px"
+    (close)="showDialog = false">
+
+    <app-product-form
+        [product]="selectedProduct"
+        (save)="save($event)"
+        (cancel)="showDialog = false">
+    </app-product-form>
+
+</app-erp-dialog>
+

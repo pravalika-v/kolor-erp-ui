@@ -1,0 +1,31 @@
+<div
+    class="search-box"
+    [style.width]="width">
+
+    <i class="fa-solid fa-search"></i>
+
+    <input
+
+        type="text"
+
+        [(ngModel)]="keyword"
+
+        [placeholder]="placeholder"
+
+        (keyup)="onSearch()">
+
+    @if(keyword){
+
+        <button
+
+            class="clear-btn"
+
+            (click)="clear()">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    }
+
+</div>

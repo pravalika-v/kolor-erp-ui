@@ -1,0 +1,107 @@
+@use '../../../../styles/variables' as *;
+
+.dialog-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    animation:fade .2s;
+}
+
+.dialog{
+
+    width:95%;
+
+    background:white;
+
+    border-radius:$radius;
+
+    box-shadow:$shadow;
+
+    overflow:hidden;
+
+    animation:popup .25s;
+}
+
+.dialog-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 25px;
+
+    border-bottom:1px solid #eee;
+}
+
+.dialog-header h5{
+
+    margin:0;
+
+    font-weight:600;
+}
+
+.dialog-body{
+
+    padding:25px;
+}
+
+.close-btn{
+
+    border:none;
+
+    background:none;
+
+    font-size:22px;
+
+    cursor:pointer;
+}
+
+@keyframes popup{
+
+from{
+
+transform:scale(.9);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}

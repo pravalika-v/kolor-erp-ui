@@ -1,0 +1,57 @@
+@use '../../../../styles/variables' as *;
+
+.table-wrapper{
+
+    position:relative;
+
+    background:white;
+
+    border-radius:$radius;
+
+    box-shadow:$shadow;
+
+    overflow:hidden;
+
+    min-height:220px;
+}
+
+table{
+
+    margin-bottom:0;
+}
+
+thead{
+
+    background:$secondary;
+}
+
+th{
+
+    font-weight:600;
+
+    white-space:nowrap;
+
+    padding:15px;
+}
+
+td{
+
+    padding:14px;
+
+    vertical-align:middle;
+}
+
+tbody tr{
+
+    transition:.2s;
+}
+
+tbody tr:hover{
+
+    background:#fafafa;
+}
+
+.btn{
+
+    border-radius:8px;
+}

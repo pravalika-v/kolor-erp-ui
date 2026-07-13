@@ -1,0 +1,64 @@
+<app-erp-page-header
+    title="Categories">
+
+    <button
+        class="btn btn-primary"
+        (click)="addCategory()">
+
+        <i class="fa fa-plus me-2"></i>
+
+        New Category
+
+    </button>
+
+</app-erp-page-header>
+
+<app-erp-search
+
+    (search)="search($event)">
+
+</app-erp-search>
+
+<app-erp-table
+
+    [columns]="columns"
+
+    [data]="categories"
+
+    [loading]="loading"
+
+    (edit)="edit($event)"
+
+    (delete)="delete($event)">
+
+</app-erp-table> 
+
+<app-erp-pagination
+
+    [page]="page"
+
+    [totalPages]="totalPages"
+
+    (pageChange)="page=$event;load()">
+
+</app-erp-pagination>
+
+<app-erp-dialog
+
+    [visible]="showDialog"
+
+    [title]="selectedCategory ? 'Edit Category' : 'New Category'"
+
+    (close)="showDialog=false">
+
+    <app-category-form
+
+        [category]="selectedCategory"
+
+        (save)="save($event)"
+
+        (cancel)="showDialog=false">
+
+    </app-category-form>
+
+</app-erp-dialog>

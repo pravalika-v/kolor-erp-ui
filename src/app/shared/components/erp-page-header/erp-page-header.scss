@@ -1,0 +1,73 @@
+@use '../../../../styles/variables' as *;
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.page-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+}
+
+.icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:14px;
+
+    background:$secondary;
+
+    color:$primary;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+}
+
+.page-info h2{
+
+    margin:0;
+
+    font-weight:700;
+
+    color:#2f3542;
+}
+
+.page-info p{
+
+    margin:4px 0 0;
+
+    color:#7f8c8d;
+
+    font-size:14px;
+}
+
+.page-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+}

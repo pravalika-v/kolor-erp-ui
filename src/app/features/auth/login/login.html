@@ -1,0 +1,92 @@
+<div class="container-fluid vh-100 bg-light">
+
+    <div class="row h-100">
+
+        <div class="col-lg-7 d-none d-lg-flex login-left">
+
+            <div>
+
+                <h1>Kolor ERP</h1>
+
+                <h4>Enterprise Resource Planning</h4>
+
+                <p>
+
+                    Inventory • Sales • Procurement • Production • Finance
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-5 d-flex align-items-center justify-content-center">
+
+            <div class="login-card">
+
+                <h2 class="mb-4 text-center">
+
+                    Login
+
+                </h2>
+
+                <form
+                    [formGroup]="loginForm"
+                    (ngSubmit)="login()">
+
+                    <div class="mb-3">
+
+                        <label>Email</label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            formControlName="email">
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label>Password</label>
+
+                        <input
+                            type="password"
+                            class="form-control"
+                            formControlName="password">
+
+                    </div>
+
+                    @if(error){
+
+                    <div class="alert alert-danger">
+
+                        {{error}}
+
+                    </div>
+
+                    }
+
+                    <button
+                        class="btn btn-primary w-100">
+
+                        @if(loading){
+
+                        Signing In...
+
+                        }@else{
+
+                        Login
+
+                        }
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

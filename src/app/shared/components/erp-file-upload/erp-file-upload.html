@@ -1,0 +1,59 @@
+<app-erp-form-field
+
+    [label]="label"
+
+    [required]="required"
+
+    [hint]="hint"
+
+    [error]="error">
+
+    <input
+
+        type="file"
+
+        class="form-control"
+
+        [accept]="accept"
+
+        [disabled]="disabled"
+
+        (change)="selectFile($event)">
+
+    @if(file){
+
+        <div class="mt-2">
+
+            {{file.name}}
+
+        </div>
+
+    }
+
+    @if(preview){
+
+        <img
+
+            [src]="preview"
+
+            class="preview">
+
+    }
+
+    @if(file){
+
+        <button
+
+            class="btn btn-sm btn-outline-danger mt-2"
+
+            type="button"
+
+            (click)="clear()">
+
+            Remove
+
+        </button>
+
+    }
+
+</app-erp-form-field>

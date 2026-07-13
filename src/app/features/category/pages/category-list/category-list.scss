@@ -1,0 +1,57 @@
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+}
+
+.page-header h2{
+
+    margin:0;
+
+    font-weight:700;
+}
+
+.page-header p{
+
+    color:#888;
+
+    margin:0;
+}
+
+.toolbar{
+
+    display:flex;
+
+    gap:10px;
+
+    max-width:450px;
+}
+
+.card{
+
+    border:none;
+
+    border-radius:12px;
+}
+
+.table{
+
+    vertical-align:middle;
+}
+
+.btn-primary{
+
+    background:#C06C84;
+
+    border:none;
+}
+
+.btn-primary:hover{
+
+    background:#aa5b72;
+}

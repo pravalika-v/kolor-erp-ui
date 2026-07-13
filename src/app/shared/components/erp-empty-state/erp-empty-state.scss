@@ -1,0 +1,33 @@
+@use '../../../../styles/variables' as *;
+
+.empty-state{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+    color:#777;
+}
+
+.empty-state i{
+
+    font-size:55px;
+
+    color:$primary;
+
+    margin-bottom:20px;
+}
+
+.empty-state h4{
+
+    margin-bottom:10px;
+
+    font-weight:600;
+}
+
+.empty-state p{
+
+    margin-bottom:25px;
+
+    color:#999;
+}

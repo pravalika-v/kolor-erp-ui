@@ -1,0 +1,275 @@
+<div class="container-fluid">
+
+    <div class="row mb-4">
+
+        <div class="col">
+
+            <h2>Dashboard</h2>
+
+            <p class="text-muted">
+                Welcome to Kolor ERP
+            </p>
+
+        </div>
+
+    </div>
+
+    <div *ngIf="loading" class="text-center">
+
+        Loading...
+
+    </div>
+
+    <div *ngIf="dashboard">
+
+        <!-- KPI CARDS -->
+
+        <div class="row g-4">
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card revenue">
+
+                    <h6>Total Revenue</h6>
+
+                    <h3>
+                        ₹ {{dashboard.totalSales | number}}
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card sales">
+
+                    <h6>Today's Sales</h6>
+
+                    <h3>
+
+                        ₹ {{dashboard.todaySales | number}}
+
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card purchase">
+
+                    <h6>Purchase Orders</h6>
+
+                    <h3>
+
+                        {{dashboard.purchaseOrders}}
+
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card inventory">
+
+                    <h6>Inventory Value</h6>
+
+                    <h3>
+
+                        ₹ {{dashboard.inventoryValue | number}}
+
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row g-4 mt-1">
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card">
+
+                    <h6>Customers</h6>
+
+                    <h3>{{dashboard.totalCustomers}}</h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card">
+
+                    <h6>Suppliers</h6>
+
+                    <h3>{{dashboard.totalSuppliers}}</h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card">
+
+                    <h6>Products</h6>
+
+                    <h3>{{dashboard.totalProducts}}</h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-xl-3 col-md-6">
+
+                <div class="stat-card danger">
+
+                    <h6>Low Stock</h6>
+
+                    <h3>{{dashboard.lowStockItems}}</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Charts -->
+
+        <div class="row mt-4">
+
+            <div class="col-lg-8">
+
+                <div class="dashboard-card">
+
+                    <h5>Sales Overview</h5>
+
+                    <div class="placeholder-box">
+
+                        Chart will be added in Pack 3
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <h5>Inventory Summary</h5>
+
+                    <div class="placeholder-box">
+
+                        Chart will be added in Pack 3
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Tables -->
+
+        <div class="row mt-4">
+
+            <div class="col-lg-8">
+
+                <div class="dashboard-card">
+
+                    <h5>Recent Activities</h5>
+
+                    <table class="table table-striped">
+
+                        <thead>
+
+                        <tr>
+
+                            <th>Activity</th>
+
+                            <th>User</th>
+
+                            <th>Date</th>
+
+                        </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                        <tr>
+
+                            <td>Admin Login</td>
+
+                            <td>Admin</td>
+
+                            <td>Today</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>User Created</td>
+
+                            <td>Admin</td>
+
+                            <td>Today</td>
+
+                        </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="dashboard-card">
+
+                    <h5>Low Stock Items</h5>
+
+                    <ul class="list-group">
+
+                        <li class="list-group-item">
+
+                            Mango Puree
+
+                        </li>
+
+                        <li class="list-group-item">
+
+                            Sugar Syrup
+
+                        </li>
+
+                        <li class="list-group-item">
+
+                            Plastic Cups
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,57 @@
+@use '../../../../styles/variables' as *;
+
+.erp-form-field{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:20px;
+}
+
+.form-label{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#495057;
+
+    margin-bottom:8px;
+}
+
+.required{
+
+    color:#dc3545;
+
+    margin-left:3px;
+}
+
+.control{
+
+    width:100%;
+}
+
+.error{
+
+    color:#dc3545;
+
+    margin-top:6px;
+
+    font-size:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:5px;
+}
+
+.hint{
+
+    color:#6c757d;
+
+    margin-top:6px;
+
+    font-size:12px;
+}

@@ -1,0 +1,31 @@
+@if(toast.toast$ | async; as t){
+
+<div
+
+    class="toast-box"
+
+    [ngClass]="t.type">
+
+    <i
+
+        class="fa-solid"
+
+        [ngClass]="{
+
+          'fa-circle-check':t.type==='success',
+
+          'fa-circle-xmark':t.type==='error',
+
+          'fa-circle-info':t.type==='info',
+
+          'fa-triangle-exclamation':t.type==='warning'
+
+        }">
+
+    </i>
+
+    {{t.message}}
+
+</div>
+
+}

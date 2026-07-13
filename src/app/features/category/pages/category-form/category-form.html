@@ -1,0 +1,38 @@
+<form
+    [formGroup]="form"
+    (ngSubmit)="onSave()">
+
+  <app-erp-input
+    label="Category Name"
+    placeholder="Enter category name"
+    formControlName="name">
+</app-erp-input>
+
+<app-erp-textarea
+    label="Description"
+    placeholder="Enter description"
+    formControlName="description">
+</app-erp-textarea>
+
+    <div class="buttons">
+
+        <button
+            type="button"
+            class="btn btn-secondary"
+            (click)="onCancel()">
+
+            Cancel
+
+        </button>
+
+        <button
+            type="submit"
+            class="btn btn-primary">
+
+            {{category ? 'Update' : 'Save'}}
+
+        </button>
+
+    </div>
+
+</form>

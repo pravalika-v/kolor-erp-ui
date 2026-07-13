@@ -1,0 +1,49 @@
+<div class="erp-pagination">
+
+    <div class="page-info">
+
+        Total Records :
+
+        <strong>{{totalElements}}</strong>
+
+    </div>
+
+    <div class="buttons">
+
+        <button
+
+            class="btn btn-light"
+
+            (click)="previous()"
+
+            [disabled]="page===0">
+
+            Previous
+
+        </button>
+
+        <span>
+
+            {{page+1}}
+
+            /
+
+            {{totalPages}}
+
+        </span>
+
+        <button
+
+            class="btn btn-light"
+
+            (click)="next()"
+
+            [disabled]="page>=totalPages-1">
+
+            Next
+
+        </button>
+
+    </div>
+
+</div>

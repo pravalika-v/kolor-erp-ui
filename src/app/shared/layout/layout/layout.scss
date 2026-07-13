@@ -1,0 +1,24 @@
+.erp-layout{
+    display:flex;
+    min-height:100vh;
+    background:#f7f8fc;
+}
+
+.main-content{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    margin-left:260px;
+    transition:.3s;
+}
+
+.main-content.expanded{
+    margin-left:80px;
+}
+
+.page-content{
+    flex:1;
+    padding:24px;
+    overflow:auto;
+    background:#f7f8fc;
+}

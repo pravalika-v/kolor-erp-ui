@@ -1,0 +1,47 @@
+<div class="erp-form-field">
+
+    @if(label){
+
+        <label class="form-label">
+
+            {{label}}
+
+            @if(required){
+
+                <span class="required">*</span>
+
+            }
+
+        </label>
+
+    }
+
+    <div class="control">
+
+        <ng-content></ng-content>
+
+    </div>
+
+    @if(error){
+
+        <small class="error">
+
+            <i class="fa-solid fa-circle-exclamation"></i>
+
+            {{error}}
+
+        </small>
+
+    }
+
+    @else if(hint){
+
+        <small class="hint">
+
+            {{hint}}
+
+        </small>
+
+    }
+
+</div>

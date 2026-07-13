@@ -1,0 +1,28 @@
+.erp-pagination{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+}
+
+.page-info{
+
+    color:#777;
+}
+
+.buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+}
